@@ -1,0 +1,8 @@
+{
+  "version": 45,
+  "name": "1.45",
+  "notes": "Palabra gigante automática: una diapositiva con una sola palabra se proyecta blanca y gigante (Inter Display Bold) sobre el fondo de siempre",
+  "selah": "SELAH.apk",
+  "receiver": "SELAH-Receiver.apk",
+  "pads": "SELAH-Pads.apk"
+}
