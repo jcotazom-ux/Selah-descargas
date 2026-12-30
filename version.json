@@ -1,0 +1,42 @@
+{
+  "version": 75,
+  "name": "1.75",
+  "notes": "Chords: arregla regex que Android no acepta (abría y cerraba la canción); más nombres de sección",
+  "selah": "SELAH.apk",
+  "receiver": "SELAH-Receiver.apk",
+  "pads": "SELAH-Pads.apk",
+  "predica": "SELAH-Predica.apk",
+  "chords": "SELAH-Chords.apk",
+  "apps": {
+    "selah": {
+      "version": 61,
+      "name": "1.61",
+      "notes": "Cada app con su propia versión: si cambia una (p. ej. SELAH Prédica), a las demás no les aparece actualización",
+      "commit": "d6fc005136c4b1a35c2ff4c227ce8d137c98ae4a"
+    },
+    "receiver": {
+      "version": 61,
+      "name": "1.61",
+      "notes": "Cada app con su propia versión: si cambia una (p. ej. SELAH Prédica), a las demás no les aparece actualización",
+      "commit": "d6fc005136c4b1a35c2ff4c227ce8d137c98ae4a"
+    },
+    "pads": {
+      "version": 62,
+      "name": "1.62",
+      "notes": "SELAH Chords: app nueva (pistas separadas, acordes, letra, afinador, herramientas). Qol sin afinador",
+      "commit": "7cde2e1c144ef3d40f49a635fe0131e4c885cf15"
+    },
+    "predica": {
+      "version": 68,
+      "name": "1.68",
+      "notes": "SELAH Prédica: fondos con IA según el tema (encargo de arte + texto puesto por la app), carrusel 6-8 láminas, imágenes de frases con palabras destacadas, ficha completa (tema, versículos, recursos) y subtítulos animados",
+      "commit": "5d13389c5b729feb71e3d9efd5ec12579d97f2aa"
+    },
+    "chords": {
+      "version": 75,
+      "name": "1.75",
+      "notes": "Chords: arregla regex que Android no acepta (abría y cerraba la canción); más nombres de sección",
+      "commit": "10c6e92dbb95064a3f3e8d86d9efd2073e0472d5"
+    }
+  }
+}
